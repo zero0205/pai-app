@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Travel Expense Dev",
+    "slug": "pai-travel-expense",
+    "version": "0.1.0",
+    "scheme": "pai-travel-expense",
+    "platforms": ["android", "ios"],
+    "android": {
+      "package": "dev.travelexpense.pai"
+    },
+    "ios": {
+      "bundleIdentifier": "dev.travelexpense.pai"
+    },
+    "plugins": ["expo-router", "expo-sqlite"]
+  }
+}

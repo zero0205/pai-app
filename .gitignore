@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+coverage/
+/android/
+/ios/
+*.tsbuildinfo
+*.log
+.env*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
